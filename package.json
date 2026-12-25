@@ -1,5 +1,6 @@
 {
   "name": "mc-mod-site-template",
+  "license": "MIT-0",
   "private": true,
   "type": "module",
   "scripts": {
