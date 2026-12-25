@@ -8,7 +8,7 @@ export interface FeatureItem {
 export const siteConfig = {
   name: 'ModName',
   fullName: 'ModName',
-  metaTitle: 'ModName | Short Tagline',
+  metaTitle: 'ModName',
   metaDescription: 'A short description of what your Minecraft mod does.',
   compatibility: 'Minecraft 1.21.1 · NeoForge',
   logo: './images/logo.svg',
