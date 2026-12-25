@@ -1,0 +1,10 @@
+{
+  "nodeModulesDir": "auto",
+  "tasks": {
+    "dev": "deno run -A node_modules/nuxt/bin/nuxt.mjs dev",
+    "build": "deno run -A node_modules/nuxt/bin/nuxt.mjs build",
+    "generate": "deno run -A node_modules/nuxt/bin/nuxt.mjs generate",
+    "preview": "deno task --config .output/deno.json start",
+    "prepare": "deno run -A node_modules/nuxt/bin/nuxt.mjs prepare"
+  }
+}
